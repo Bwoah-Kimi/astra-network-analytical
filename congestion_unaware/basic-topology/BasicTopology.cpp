@@ -11,9 +11,11 @@ using namespace NetworkAnalytical;
 using namespace NetworkAnalyticalCongestionUnaware;
 
 BasicTopology::BasicTopology(const int npus_count, const Bandwidth bandwidth, const Latency latency) noexcept
-    : latency(latency),
+    : Topology(),
       basic_topology_type(TopologyBuildingBlock::Undefined),
-      Topology() {
+      bandwidth(bandwidth),
+      bandwidth_Bpns(bw_GBps_to_Bpns(bandwidth)),
+      latency(latency) {
     assert(npus_count > 0);
     assert(bandwidth > 0);
     assert(latency >= 0);

@@ -5,8 +5,8 @@ LICENSE file in the root directory of this source tree.
 
 #pragma once
 
-#include "common/Type.h"
-#include "congestion_aware/BasicTopology.h"
+#include "../common/Type.h"
+#include "BasicTopology.h"
 #include <cassert>
 
 using namespace NetworkAnalytical;

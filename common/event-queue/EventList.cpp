@@ -9,10 +9,6 @@ LICENSE file in the root directory of this source tree.
 using namespace NetworkAnalytical;
 
 EventList::EventList(const EventTime event_time) noexcept : event_time(event_time) {
-    assert(event_time >= 0);
-
-    // create an empty event list
-    events = std::list<Event>();
 }
 
 EventTime EventList::get_event_time() const noexcept {

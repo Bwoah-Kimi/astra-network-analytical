@@ -5,6 +5,7 @@ LICENSE file in the root directory of this source tree.
 
 #include "congestion_unaware/Topology.h"
 #include <cassert>
+#include <cstddef>
 
 using namespace NetworkAnalytical;
 using namespace NetworkAnalyticalCongestionUnaware;
@@ -24,13 +25,13 @@ int Topology::get_dims_count() const noexcept {
 }
 
 std::vector<int> Topology::get_npus_count_per_dim() const noexcept {
-    assert(npus_count_per_dim.size() == dims_count);
+    assert(npus_count_per_dim.size() == static_cast<size_t>(dims_count));
 
     return npus_count_per_dim;
 }
 
 std::vector<Bandwidth> Topology::get_bandwidth_per_dim() const noexcept {
-    assert(bandwidth_per_dim.size() == dims_count);
+    assert(bandwidth_per_dim.size() == static_cast<size_t>(dims_count));
 
     return bandwidth_per_dim;
 }

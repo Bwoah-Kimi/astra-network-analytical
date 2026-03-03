@@ -5,9 +5,9 @@ LICENSE file in the root directory of this source tree.
 
 #pragma once
 
-#include "common/EventQueue.h"
-#include "common/Type.h"
-#include "congestion_aware/Type.h"
+#include "../common/EventQueue.h"
+#include "../common/Type.h"
+#include "Type.h"
 #include <memory>
 
 using namespace NetworkAnalytical;

@@ -5,8 +5,8 @@ LICENSE file in the root directory of this source tree.
 
 #pragma once
 
-#include "common/Type.h"
-#include "congestion_unaware/Topology.h"
+#include "../common/Type.h"
+#include "Topology.h"
 
 using namespace NetworkAnalytical;
 

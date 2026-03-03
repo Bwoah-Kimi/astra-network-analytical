@@ -5,8 +5,8 @@ LICENSE file in the root directory of this source tree.
 
 #pragma once
 
-#include "common/EventList.h"
-#include "common/Type.h"
+#include "EventList.h"
+#include "Type.h"
 
 namespace NetworkAnalytical {
 

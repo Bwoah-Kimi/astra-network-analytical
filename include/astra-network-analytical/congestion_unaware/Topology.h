@@ -5,7 +5,7 @@ LICENSE file in the root directory of this source tree.
 
 #pragma once
 
-#include "common/Type.h"
+#include "../common/Type.h"
 #include <vector>
 
 using namespace NetworkAnalytical;

@@ -5,7 +5,7 @@ LICENSE file in the root directory of this source tree.
 
 #pragma once
 
-#include "common/Type.h"
+#include "Type.h"
 #include <iostream>
 #include <yaml-cpp/yaml.h>
 
@@ -93,10 +93,10 @@ class NetworkParser {
     void parse_network_config_yml(const YAML::Node& network_config) noexcept;
 
     /**
-     * Check the validity and correctness of the parsed network input
-     * configurations.
+     * Check if the parsed network configuration is valid.
+     * If not, it will exit the program with a corresponding message.
      */
-    void check_validity() const noexcept;
+    void check_validity() const;
 
     /**
      * Given a yaml node whose type is list of type T,

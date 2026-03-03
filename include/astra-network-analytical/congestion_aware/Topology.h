@@ -5,9 +5,9 @@ LICENSE file in the root directory of this source tree.
 
 #pragma once
 
-#include "common/EventQueue.h"
-#include "congestion_aware/Chunk.h"
-#include "congestion_aware/Device.h"
+#include "../common/EventQueue.h"
+#include "Chunk.h"
+#include "Device.h"
 #include <memory>
 #include <vector>
 

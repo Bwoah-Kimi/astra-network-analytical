@@ -16,7 +16,7 @@ void Topology::set_event_queue(std::shared_ptr<EventQueue> event_queue) noexcept
     Link::set_event_queue(std::move(event_queue));
 }
 
-Topology::Topology() noexcept : npus_count(-1), devices_count(-1), dims_count(-1) {
+Topology::Topology() noexcept : devices_count(-1), npus_count(-1), dims_count(-1) {
     npus_count_per_dim = {};
 }
 
@@ -43,13 +43,13 @@ int Topology::get_dims_count() const noexcept {
 }
 
 std::vector<int> Topology::get_npus_count_per_dim() const noexcept {
-    assert(npus_count_per_dim.size() == dims_count);
+    assert(npus_count_per_dim.size() == static_cast<size_t>(dims_count));
 
     return npus_count_per_dim;
 }
 
 std::vector<Bandwidth> Topology::get_bandwidth_per_dim() const noexcept {
-    assert(bandwidth_per_dim.size() == dims_count);
+    assert(bandwidth_per_dim.size() == static_cast<size_t>(dims_count));
 
     return bandwidth_per_dim;
 }
